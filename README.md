@@ -198,9 +198,9 @@ Plain text, editable with Notepad and **reloaded automatically** (no need to res
 | **Drag** | Move her |
 | **Right click** | Mini menu (hide, teleport, voice, pause, quit) |
 
-| Excited | Annoyed | Suspicious | Relaxed |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/images/capri_excited.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_annoyed.png" width="130"> | <img src="docs/images/capri_suspicious.png" width="160"> | <img src="docs/images/capri_laying.png" width="170" style="image-rendering: pixelated"> |
+| Excited | Annoyed | Suspicious | Relaxed | Sit |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/images/capri_excited.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_annoyed.png" width="130"> | <img src="docs/images/capri_suspicious.png" width="160"> | <img src="docs/images/capri_laying.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_sit.png" width="170" style="image-rendering: pixelated"> |
 
 She changes expression depending on the situation, her mouth follows her voice, and what she says appears in a neon
 speech bubble.
