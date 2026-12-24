@@ -6,7 +6,9 @@ echo ============================================================
 echo.
 
 cd /d "%~dp0"
-python creer_raccourci.py --demarrage
+set "PYTHON=python"
+if exist "%~dp0.capri-env\Scripts\python.exe" set "PYTHON=%~dp0.capri-env\Scripts\python.exe"
+"%PYTHON%" creer_raccourci.py --demarrage
 
 if %ERRORLEVEL% EQU 0 (
     echo.

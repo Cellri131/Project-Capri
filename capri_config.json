@@ -4,8 +4,8 @@
     "taille": "moyenne",
     "opacite": 1.0,
     "bulle": true,
-    "deplacements_auto": true,
-    "frequence_teleportation": "intense",
+    "deplacements_auto": false,
+    "frequence_teleportation": "jamais",
     "se_percher": true,
     "decalage_perchoir": 0,
     "apparitions_auto": true,
@@ -23,8 +23,8 @@
       25
     ],
     "position": "libre",
-    "x": 1325,
-    "y": 510
+    "x": 448,
+    "y": 722
   },
   "voix": {
     "moteur": "local",
@@ -61,7 +61,7 @@
   "phrases": {
     "probabilite": 0.8,
     "bavardage": true,
-    "niveau_parole": "discrete",
+    "niveau_parole": "silencieuse",
     "visible_secondes": [
       30,
       120

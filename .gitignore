@@ -1,0 +1,11 @@
+/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*.json
+**/capri_log.txt
+**/capri_config.json
+/capri_log.txt
+/capri_config.json
+

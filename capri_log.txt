@@ -687,3 +687,143 @@
 [2026-11-11 16:58:34] Capri : Aïe, pas si fort. Enfin... pas si pixelisé.
 [2026-11-11 16:59:27] Arrêt de Capri...
 [2026-11-11 16:59:28] Capri s'est arrêtée.
+[2026-11-11 17:00:14] ============================================================
+[2026-11-11 17:00:14] CAPRI - ASSISTANTE VOCALE
+[2026-11-11 17:00:14] ============================================================
+[2026-11-11 17:00:14] Démarrage de Capri...
+[2026-11-11 17:00:14] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-11 17:00:15] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-11 17:00:15] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-11-11 17:00:18] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-11 17:00:23] Capri : Téléportation réussie ! Je ne m'en lasse pas.
+[2026-11-11 17:01:19] Capri : Un contact physique ? Original.
+[2026-11-11 17:13:27] Capri : Je me suis sentie à l'étroit, alors j'ai pris un raccourci.
+[2026-11-11 17:13:31] Capri : Hé, tu savais que dans le réseau, il n'y a jamais de nuit ? Je ne dors jamais vraiment.
+[2026-11-11 17:13:49] Capri : Je change de coin, on ne sait jamais ce qui se cache dans les pixels voisins.
+[2026-11-11 17:14:29] Arrêt de Capri...
+[2026-11-11 17:14:30] Capri s'est arrêtée.
+[2026-11-12 14:27:10] ============================================================
+[2026-11-12 14:27:10] CAPRI - ASSISTANTE VOCALE
+[2026-11-12 14:27:10] ============================================================
+[2026-11-12 14:27:10] Démarrage de Capri...
+[2026-11-12 14:27:12] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-12 14:27:13] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-12 14:27:13] Capri : Et voilà, je suis de retour dans le flux. Appelle-moi quand tu as envie d'explorer quelque chose.
+[2026-11-12 14:27:36] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-12 14:27:54] Capri : Hop, changement de point de vue. La vue est meilleure par ici.
+[2026-11-12 14:28:30] Capri : Oui ? Besoin de moi ?
+[2026-11-12 14:28:39] Arrêt de Capri...
+[2026-11-12 14:28:40] Capri s'est arrêtée.
+[2026-11-12 15:08:28] ============================================================
+[2026-11-12 15:08:28] CAPRI - ASSISTANTE VOCALE
+[2026-11-12 15:08:28] ============================================================
+[2026-11-12 15:08:28] Démarrage de Capri...
+[2026-11-12 15:08:29] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-12 15:08:30] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-12 15:08:30] Capri : Et voilà, je suis de retour dans le flux. Appelle-moi quand tu as envie d'explorer quelque chose.
+[2026-11-12 15:08:33] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-12 15:09:20] Arrêt de Capri...
+[2026-11-12 15:09:21] Capri s'est arrêtée.
+[2026-11-12 15:25:45] ============================================================
+[2026-11-12 15:25:45] CAPRI - ASSISTANTE VOCALE
+[2026-11-12 15:25:45] ============================================================
+[2026-11-12 15:25:45] Démarrage de Capri...
+[2026-11-12 15:25:45] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-12 15:25:46] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-12 15:25:46] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-11-12 15:25:49] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-12 15:26:05] Capri : Un éclair, un saut, et me voilà ailleurs. Pratique, non ?
+[2026-11-12 15:26:18] Niveau de bavardage : silencieuse
+[2026-11-12 15:26:19] Capri : Hé ! Je te vois, tu sais.
+[2026-11-12 15:26:28] Fréquence de téléportation : jamais
+[2026-11-12 15:34:59] Fréquence de téléportation : jamais
+[2026-11-12 15:36:09] Fréquence de téléportation : jamais
+[2026-11-12 16:07:02] Arrêt de Capri...
+[2026-11-12 16:07:03] Capri s'est arrêtée.
+[2026-11-13 10:55:50] ============================================================
+[2026-11-13 10:55:50] CAPRI - ASSISTANTE VOCALE
+[2026-11-13 10:55:50] ============================================================
+[2026-11-13 10:55:50] Démarrage de Capri...
+[2026-11-13 10:55:52] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-13 10:55:53] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-13 10:55:53] Capri : Et voilà, je suis de retour dans le flux. Appelle-moi quand tu as envie d'explorer quelque chose.
+[2026-11-13 10:55:54] Aucune fenêtre où se percher pour le moment
+[2026-11-13 10:55:58] Aucune fenêtre où se percher pour le moment
+[2026-11-13 10:56:18] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-13 12:05:09] Capri : Aïe, pas si fort. Enfin... pas si pixelisé.
+[2026-11-13 12:09:45] Arrêt de Capri...
+[2026-11-13 12:09:46] Capri s'est arrêtée.
+[2026-11-18 15:40:53] ============================================================
+[2026-11-18 15:40:53] CAPRI - ASSISTANTE VOCALE
+[2026-11-18 15:40:53] ============================================================
+[2026-11-18 15:40:53] Démarrage de Capri...
+[2026-11-18 15:40:56] Capri : Hé ! Je te vois, tu sais.
+[2026-11-18 15:40:57] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-18 15:40:58] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-18 15:40:58] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-11-18 15:41:24] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-11-18 15:42:22] Arrêt de Capri...
+[2026-11-18 15:42:23] Capri s'est arrêtée.
+[2026-11-19 14:54:33] ============================================================
+[2026-11-19 14:54:33] CAPRI - ASSISTANTE VOCALE
+[2026-11-19 14:54:33] ============================================================
+[2026-11-19 14:54:33] Démarrage de Capri...
+[2026-11-19 14:54:35] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-19 14:54:36] Arrêt de Capri...
+[2026-11-19 14:54:36] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-19 14:54:36] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-11-19 14:54:37] Capri s'est arrêtée.
+[2026-11-19 15:08:12] ============================================================
+[2026-11-19 15:08:12] CAPRI - ASSISTANTE VOCALE
+[2026-11-19 15:08:12] ============================================================
+[2026-11-19 15:08:12] Démarrage de Capri...
+[2026-11-19 15:08:13] Micro ouvert, calibrage du bruit ambiant...
+[2026-11-19 15:08:14] Seuil d'énergie : 120 (limites 120-800)
+[2026-11-19 15:08:14] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-11-19 15:08:31] Capri : Aïe, pas si fort. Enfin... pas si pixelisé.
+[2026-11-19 15:08:56] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode économie.
+[2026-11-19 15:09:34] Arrêt de Capri...
+[2026-11-19 15:09:35] Capri s'est arrêtée.
+[2026-12-02 12:15:57] ============================================================
+[2026-12-02 12:15:57] CAPRI - ASSISTANTE VOCALE
+[2026-12-02 12:15:57] ============================================================
+[2026-12-02 12:15:57] Démarrage de Capri...
+[2026-12-02 12:16:03] Micro ouvert, calibrage du bruit ambiant...
+[2026-12-02 12:16:04] Seuil d'énergie : 120 (limites 120-800)
+[2026-12-02 12:16:04] Capri : Et voilà, je suis de retour dans le flux. Appelle-moi quand tu as envie d'explorer quelque chose.
+[2026-12-02 12:16:50] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode économie.
+[2026-12-03 14:29:58] Arrêt de Capri...
+[2026-12-03 14:29:59] Capri s'est arrêtée.
+[2026-12-08 11:31:25] ============================================================
+[2026-12-08 11:31:25] CAPRI - ASSISTANTE VOCALE
+[2026-12-08 11:31:25] ============================================================
+[2026-12-08 11:31:25] Démarrage de Capri...
+[2026-12-08 11:31:29] Micro ouvert, calibrage du bruit ambiant...
+[2026-12-08 11:31:31] Seuil d'énergie : 120 (limites 120-800)
+[2026-12-08 11:31:31] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-12-08 11:32:30] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode économie.
+[2026-12-08 11:40:46] Arrêt de Capri...
+[2026-12-08 11:40:47] Capri s'est arrêtée.
+[2026-12-08 13:09:37] ============================================================
+[2026-12-08 13:09:37] CAPRI - ASSISTANTE VOCALE
+[2026-12-08 13:09:37] ============================================================
+[2026-12-08 13:09:37] Démarrage de Capri...
+[2026-12-08 13:09:38] Micro ouvert, calibrage du bruit ambiant...
+[2026-12-08 13:09:39] Seuil d'énergie : 120 (limites 120-800)
+[2026-12-08 13:09:39] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-12-08 13:10:03] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode normal.
+[2026-12-08 13:12:07] Arrêt de Capri...
+[2026-12-08 13:12:08] Capri s'est arrêtée.
+[2026-12-17 19:25:35] ============================================================
+[2026-12-17 19:25:35] CAPRI - ASSISTANTE VOCALE
+[2026-12-17 19:25:35] ============================================================
+[2026-12-17 19:25:35] Démarrage de Capri...
+[2026-12-17 19:25:36] Capri : Je suis déjà là ! Pas besoin de me relancer, je ne bouge pas du réseau.
+[2026-12-17 19:25:46] Capri : Connexion établie. Capri est en ligne. Dis simplement mon nom quand tu veux discuter.
+[2026-12-17 19:25:49] Micro ouvert, calibrage du bruit ambiant...
+[2026-12-17 19:25:51] Seuil d'énergie : 120 (limites 120-800)
+[2026-12-17 19:27:31] Initiative retardée : elle parle
+[2026-12-17 19:28:31] Initiative retardée : elle parle
+[2026-12-17 19:30:31] Capri est en ligne. Voix : capri, local, edge, windows. Cerveau : répliques intégrées. Mode économie.
+[2026-12-17 19:30:59] Arrêt de Capri...
+[2026-12-17 19:31:00] Capri s'est arrêtée.

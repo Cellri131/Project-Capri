@@ -69,12 +69,24 @@ her, talk to her, tune her behaviour and fix common problems.
 
 | Item | Check |
 |:-----|:------|
-| System | Windows 10 or 11 |
-| Python | 3.12 installed (`python --version`) |
-| Dependencies | `installer_dependances.bat` run once (see `requirements.txt`) |
+| System | Windows 10 or 11, 64-bit |
+| Python | Python 3.12 64-bit, detected or installed by the setup |
+| Dependencies | Installed by the setup in Capri's isolated environment |
 | Voice | `capri_french.safetensors` next to `assistant_vocal.py` |
 | Microphone | Allowed for desktop apps (`verifier_permissions_micro.bat`) |
 | Internet | Required for speech recognition (Google) |
+
+### Installation
+
+Run `dist\Capri-Setup.exe` and follow the wizard. It installs Capri for the current Windows user, detects
+Python 3.12 64-bit and offers to download it if necessary, then installs the Python dependencies. Choose whether
+to create a desktop shortcut, start Capri with Windows, and download the optional Piper fallback voice. An internet
+connection and several gigabytes of free space are needed for the dependencies. The Pocket-TTS base model is also
+downloaded on first use.
+
+Close Capri before reinstalling. The setup preserves an existing `capri_config.json` and `phrases.txt` in the selected folder. Uninstall from Windows
+Settings; Python and your configuration, phrases and downloaded voice models are kept. To build the installer from
+source, compile `Capri-Setup.iss` with Inno Setup 6 (`ISCC.exe Capri-Setup.iss`).
 
 ---
 
@@ -84,7 +96,7 @@ her, talk to her, tune her behaviour and fix common problems.
 
 Start Capri from the desktop.
 
-1. **Double-click the `Capri` shortcut on the desktop** (created by `creer_raccourci_bureau.bat`).
+1. **Double-click the `Capri` shortcut on the desktop** (if selected during setup), or use the Start menu.
 2. Capri appears in a pink and green lightning flash.
 3. An icon is placed in the notification area (hidden icons, next to the clock).
 
@@ -699,12 +711,25 @@ la lancer, à lui parler, à régler son comportement et à résoudre les probl�
 
 | Élément | À vérifier |
 |:--------|:-----------|
-| Système | Windows 10 ou 11 |
-| Python | 3.12 installé (`python --version`) |
-| Dépendances | `installer_dependances.bat` exécuté une fois (voir `requirements.txt`) |
+| Système | Windows 10 ou 11, 64 bits |
+| Python | Python 3.12 64 bits, détecté ou installé par l'assistant |
+| Dépendances | Installées par l'assistant dans un environnement isolé |
 | Voix | `capri_french.safetensors` à côté de `assistant_vocal.py` |
 | Micro | Autorisé pour les applications de bureau (`verifier_permissions_micro.bat`) |
 | Internet | Nécessaire pour la reconnaissance vocale (Google) |
+
+### Installation
+
+Lance `dist\Capri-Setup.exe` et suis l'assistant. Il installe Capri pour ton compte Windows, détecte Python 3.12
+64 bits et propose de le télécharger si nécessaire, puis installe les dépendances Python. Tu peux choisir de créer un
+raccourci sur le bureau, de lancer Capri au démarrage et de télécharger la voix de secours Piper facultative.
+Une connexion internet et plusieurs gigaoctets libres sont nécessaires pour les dépendances. Le modèle de base
+Pocket-TTS est également téléchargé à sa première utilisation.
+
+Ferme Capri avant de la réinstaller. Une réinstallation conserve les fichiers `capri_config.json` et `phrases.txt` déjà présents dans le dossier choisi.
+La désinstallation se fait dans les paramètres Windows ; Python, les réglages, les phrases et les modèles vocaux
+téléchargés sont conservés. Pour reconstruire l'installateur, compile `Capri-Setup.iss` avec Inno Setup 6
+(`ISCC.exe Capri-Setup.iss`).
 
 ---
 
@@ -714,7 +739,7 @@ la lancer, à lui parler, à régler son comportement et à résoudre les probl�
 
 Démarre Capri depuis le bureau.
 
-1. **Double-clique sur le raccourci `Capri` du bureau** (créé par `creer_raccourci_bureau.bat`).
+1. **Double-clique sur le raccourci `Capri` du bureau** (si choisi pendant l'installation), ou utilise le menu Démarrer.
 2. Capri apparaît dans un éclair rose et vert.
 3. Une icône se place dans la zone de notification (icônes cachées, à côté de l'horloge).
 

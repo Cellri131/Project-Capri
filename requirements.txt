@@ -1,6 +1,6 @@
 SpeechRecognition==3.10.1
 # Packages pour Python 3.13+
-audioop-lts>=0.2.2
+audioop-lts>=0.2.2; python_version >= "3.13"
 setuptools>=75.0.0
 # PyAudio (microphone)
 pyaudio==0.2.14
