@@ -55,3 +55,4 @@ Hé, tu savais que dans le réseau, il n'y a jamais de nuit ? Je ne dors jamais 
 Dis-moi si je gêne, je peux toujours me faire toute petite. Enfin, plus ou moins.
 [content] Ça fait plaisir d'être là. Même sans rien faire, c'est agréable de partager ton écran.
 Il y a des milliers de signaux qui passent par ici à chaque seconde. Et toi, à quoi tu penses ?
+[suspicieuse] J'ai connu un grand joueur sur un jeu j'ai jamais réussi à le battre, je crois que c'était Mine Block, sur Hypixal. il s'appelait "Arak-nori"...
