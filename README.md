@@ -198,12 +198,12 @@ Plain text, editable with Notepad and **reloaded automatically** (no need to res
 | **Drag** | Move her |
 | **Right click** | Mini menu (hide, teleport, voice, pause, quit) |
 
-| Excited | Annoyed | Suspicious | Relaxed | Sit |
+| Excited | Annoyed | Suspicious | Relaxed | Sitting |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="docs/images/capri_excited.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_annoyed.png" width="130"> | <img src="docs/images/capri_suspicious.png" width="160"> | <img src="docs/images/capri_laying.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_sit.png" width="170" style="image-rendering: pixelated"> |
 
-She changes expression depending on the situation, her mouth follows her voice, and what she says appears in a neon
-speech bubble.
+She can now sit down. She changes expression depending on the situation, her mouth follows her voice, and what she
+says appears in a neon speech bubble.
 
 Tray menu (left click: show / hide; right click: menu):
 
@@ -821,11 +821,12 @@ Texte brut, modifiable avec le Bloc-notes, **relu automatiquement** (pas besoin 
 | **Glisser** | La déplacer |
 | **Clic droit** | Mini-menu (cacher, se téléporter, voix, pause, quitter) |
 
-| Enthousiaste | Agacée | Soupçonneuse | Détendue |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/images/capri_excited.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_annoyed.png" width="130"> | <img src="docs/images/capri_suspicious.png" width="160"> | <img src="docs/images/capri_laying.png" width="170" style="image-rendering: pixelated"> |
+| Enthousiaste | Agacée | Soupçonneuse | Détendue | Assise |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/images/capri_excited.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_annoyed.png" width="130"> | <img src="docs/images/capri_suspicious.png" width="160"> | <img src="docs/images/capri_laying.png" width="170" style="image-rendering: pixelated"> | <img src="docs/images/capri_sit.png" width="170" style="image-rendering: pixelated"> |
 
-Elle change d'expression selon la situation, sa bouche suit sa voix, et ce qu'elle dit s'affiche en bulle néon.
+Elle peut maintenant s'asseoir. Elle change d'expression selon la situation, sa bouche suit sa voix, et ce qu'elle dit
+s'affiche en bulle néon.
 
 Menu de l'icône (clic gauche : afficher / cacher ; clic droit : menu) :
 
