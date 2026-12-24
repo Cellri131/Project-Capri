@@ -1283,6 +1283,6 @@ Les prochaines mises à jour incluront :
 - Nouvel avatar, expressions et gestes
 - Support pour plus de langues
 
-<p align="center"><sub>Capri 2.0 – before Carl – for any question, bug report or feedback text me on discord : cellri131· <a href="#capri--user-guide--guide-dutilisation">↑ Haut de page</a> · <a href="#english-version">English version</a></sub></p>
+<p align="center"><sub>Capri – before Carl, RIP – for any question, bug report or feedback text me on discord : cellri131 or email : r_baruchello@hotmail.com· <a href="#capri--user-guide--guide-dutilisation">↑ Haut de page</a> · <a href="#english-version">English version</a></sub></p>
 
 
